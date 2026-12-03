@@ -61,7 +61,7 @@ string regel_uit_bestand(const string &naam, int nr) {
         s.pop_back();
     }
     if (s != "VERHAAL") {
-        throw string(s);
+        throw s;
     }
     while (i<nr && getline(inv,s))
         i++;

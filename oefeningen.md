@@ -39,36 +39,36 @@
 
 ## 🏗️ Labo 4 — Classes (Executables 16–18)
 
-| Exercise   | Status | Difficulty | Notes |
-|------------|--------|------------|-------|
-| oefening16 | ☐      | ⭐⭐         |       |
-| oefening17 | ☐      | ⭐⭐         |       |
-| oefening18 | ☐      | ⭐⭐⭐        |       |
+| Exercise   | Status | Difficulty | Notes                                                                                                                                                                                                  |
+|------------|--------|------------|--------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
+| oefening16 | ⚠️     | ⭐⭐         | Opletten wanneer welke structuur voor welke operator (friend?, breuk of breuk&, const?, breuk::) + wanneer wel en geen copy constructor <br> Als je breuk wil toevoegen aan een set vergeet < niet!!!! |
+| oefening17 | ⚠️     | ⭐⭐         | templating in classes                                                                                                                                                                                  |
+| oefening18 | ⚠️⚠️⚠️ | ⭐⭐⭐        | vage blokken doos oef                                                                                                                                                                                  |
 
 ---
 
 ## 🧬 Labo 5 — Overerving (Executables 19–24)
 
-| Exercise   | Status | Difficulty | Notes |
-|------------|--------|------------|-------|
-| oefening19 | ☐      | ⭐⭐         |       |
-| oefening20 | ☐      | ⭐⭐         |       |
-| oefening21 | ☐      | ⭐⭐         |       |
-| oefening22 | ☐      | ⭐⭐⭐        |       |
-| oefening23 | ☐      | ⭐⭐⭐        |       |
-| oefening24 | ☐      | ⭐⭐⭐        |       |
+| Exercise   | Status | Difficulty | Notes                                                                                                                                                                                                                                                                             |
+|------------|--------|------------|-----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
+| oefening19 | ✅🧠    | ⭐⭐         | gebruik van virtual, operator hoeft niet opniew gemaakt worden + ook niet friend want via print kan er aan de prop geraakt worden <br> constructor oproepen van paretn bij constructor child <br> ⚠️ Denk aan const achter aan functie (-> zegt dat je class niet gaat aanpassen) |
+| oefening20 | ✅      | ⭐          | Maak gebruik van pointers als je correcte virtual functies wilt oproepen binnen collectie                                                                                                                                                                                         |
+| oefening21 | ✅      | ⭐⭐         | Laten overerven van vector + using                                                                                                                                                                                                                                                |
+| oefening22 | ✅      | ⭐⭐         | Was EX vraag, let op als pointer move -> doe nog een resize, vector weet niet dat die nu "weg" is                                                                                                                                                                                 |
+| oefening23 | ⚠️     | ⭐⭐         | operatoren van overerving van nog overerving moeten opnieuw geschereven worden <br/> Ook als je aan andere functies wilt moet je specifieren hoe dus vierkant::omtrek()                                                                                                           |
+| oefening24 | ✅      | ⭐⭐         | lambda + functie declaratie                                                                                                                                                                                                                                                       |
 
 ---
 
 ## 🚨 Labo 6 — Exception Handling & Afsluiter (Executables 25–29)
 
-| Exercise   | Status | Difficulty | Notes |
-|------------|--------|------------|-------|
-| oefening25 | ☐      | ⭐⭐         |       |
-| oefening26 | ☐      | ⭐⭐         |       |
-| oefening27 | ☐      | ⭐⭐⭐        |       |
-| oefening28 | ☐      | ⭐⭐⭐        |       |
-| oefening29 | ☐      | ⭐⭐⭐⭐       |       |
+| Exercise   | Status | Difficulty | Notes                                         |
+|------------|--------|------------|-----------------------------------------------|
+| oefening25 | ✅      | ⭐          | Wanneer wel en geen auto gebruiken voor types |
+| oefening26 | ⚠️⚠️⚠️ | ⭐⭐⭐⭐       | Rule of 5 toepassen                           |
+| oefening27 | ⚠️     | ⭐          | Werken met exceptions                         |
+| oefening28 | ☐      | ⭐⭐⭐        |                                               |
+| oefening29 | ❌      | ⭐⭐⭐⭐       |                                               |
 
 ---
 
